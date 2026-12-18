@@ -1,12 +1,12 @@
 {
   "name": "VietHud Project",
-  "version": "2.0.6",
+  "version": "3.0.1",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32",
       "parts": [
-        { "path": "Viethud_Ver206.bin", "offset": 0 }
+        { "path": "Viethud_Ver301.bin", "offset": 0 }
       ]
     }
   ],
